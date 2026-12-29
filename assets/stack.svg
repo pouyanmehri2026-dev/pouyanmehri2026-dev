@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="182" viewBox="0 0 1160 182" role="img" aria-labelledby="title">
+<title id="title">Project stack: Python, JavaScript, TypeScript, HTML, CSS</title>
+<rect width="1160" height="182" rx="24" fill="#0b1628"/>
+<g font-family="Arial,sans-serif" text-anchor="middle" font-size="17" font-weight="700" fill="#e1e9fa">
+<g transform="translate(116,73)"><circle r="44" stroke="#25435c" stroke-width="7" fill="#13283c"/><circle r="44" stroke="#66c7f5" stroke-width="7" fill="none" stroke-dasharray="210 67" transform="rotate(-90)"/><text y="7" font-size="26" fill="#66c7f5">Py</text><text y="76">Python</text></g>
+<g transform="translate(348,73)"><circle r="44" stroke="#423a24" stroke-width="7" fill="#28271d"/><circle r="44" stroke="#f2d35d" stroke-width="7" fill="none" stroke-dasharray="190 87" transform="rotate(-90)"/><text y="7" font-size="26" fill="#f2d35d">JS</text><text y="76">JavaScript</text></g>
+<g transform="translate(580,73)"><circle r="44" stroke="#243e66" stroke-width="7" fill="#182a48"/><circle r="44" stroke="#7ea6ff" stroke-width="7" fill="none" stroke-dasharray="205 72" transform="rotate(-90)"/><text y="7" font-size="26" fill="#7ea6ff">TS</text><text y="76">TypeScript</text></g>
+<g transform="translate(812,73)"><circle r="44" stroke="#55332c" stroke-width="7" fill="#33221f"/><circle r="44" stroke="#ff9d79" stroke-width="7" fill="none" stroke-dasharray="197 80" transform="rotate(-90)"/><text y="7" font-size="26" fill="#ff9d79">H5</text><text y="76">HTML</text></g>
+<g transform="translate(1044,73)"><circle r="44" stroke="#443260" stroke-width="7" fill="#2c2344"/><circle r="44" stroke="#c994ff" stroke-width="7" fill="none" stroke-dasharray="217 60" transform="rotate(-90)"/><text y="7" font-size="26" fill="#c994ff">C3</text><text y="76">CSS</text></g>
+</g>
+</svg>
