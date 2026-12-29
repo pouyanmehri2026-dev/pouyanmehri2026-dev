@@ -1,16 +1,23 @@
-## Hi there 👋
+# Pouyan Mehri
 
-<!--
-**pouyanmehri2026-dev/pouyanmehri2026-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> Independent developer · Local-first software · Open-source experiments
 
-Here are some ideas to get you started:
+## 🧩 Project stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔵 **Python**　🟡 **JavaScript**　🟣 **TypeScript**　🟠 **HTML**　🟢 **CSS**
+
+## Featured projects
+
+| Project | Focus | Status |
+| :--- | :--- | :--- |
+| [Chess](https://github.com/pouyanmehri2026-dev/chess) | Chess web interface, online play, bots and puzzles | Existing project |
+| [FarsiPDF Toolkit](https://github.com/pouyanmehri2026-dev/farsi-pdf-toolkit) | Persian PDF extraction and text-quality diagnostics | Initial release preparing |
+| [OpenLab Toolkit](https://github.com/pouyanmehri2026-dev/openlab-toolkit) | Eleven local developer, data, privacy and study tools | Initial release preparing |
+
+## ⚙️ Development approach
+
+- Build usable releases with reproducible examples and documentation.
+- Test important behavior and keep local data private by default.
+- Welcome constructive feedback and reproducible bug reports.
+
+**Current interests:** Persian-language developer tools · document processing · reliable bots · web experiences
