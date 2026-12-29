@@ -2,6 +2,8 @@
 
 <img src="assets/header.svg" alt="Pouyan — independent developer, open source and local-first tooling" width="100%" />
 
+<img src="assets/typing.svg" alt="Local-first developer tools, Persian document processing, chess and web apps" width="100%" />
+
 <a href="https://github.com/pouyanmehri2026-dev?tab=repositories"><img src="https://img.shields.io/badge/Explore-Projects-79C9FF?style=for-the-badge&logo=github&logoColor=white&labelColor=111827" alt="Explore projects" /></a>
 <a href="https://github.com/pouyanmehri2026-dev?tab=followers"><img src="https://img.shields.io/github/followers/pouyanmehri2026-dev?style=for-the-badge&logo=github&color=BBA5FF&labelColor=111827" alt="GitHub followers" /></a>
 <img src="https://img.shields.io/badge/Focus-Local--First-64E1BC?style=for-the-badge&labelColor=111827" alt="Local-first focus" />
@@ -39,43 +41,22 @@ learning: never finished
 
 <p align="center"><img src="https://skillicons.dev/icons?i=python,js,ts,html,css,git,github&theme=dark" alt="Project stack and version control" /></p>
 
-The colorful rings are decorative, not proficiency ratings.
+The animated rings are decorative, not proficiency ratings.
 
 ## 🚀 Featured projects
 
-<table><tr><td width="50%" valign="top">
+<div align="center">
 
-### ♟ [Chess](https://github.com/pouyanmehri2026-dev/chess)
-Chess web interface with online play, bots and puzzles.
+<a href="https://github.com/pouyanmehri2026-dev/chess"><img src="assets/chess-card.svg" width="48%" alt="Chess: web interface, online play, bots and puzzles" /></a>
+<a href="https://github.com/pouyanmehri2026-dev/farsi-pdf-toolkit"><img src="assets/pdf-card.svg" width="48%" alt="FarsiPDF: Persian PDF and text diagnostics" /></a>
+<a href="https://github.com/pouyanmehri2026-dev/openlab-toolkit"><img src="assets/openlab-card.svg" width="48%" alt="OpenLab: 11 tools" /></a>
+<a href="https://github.com/pouyanmehri2026-dev/openlab-toolkit/blob/main/WORKBENCH.md"><img src="assets/workbench-card.svg" width="48%" alt="Workbench: local browser dashboard" /></a>
 
-![Web](https://img.shields.io/badge/Web-79C9FF?style=flat-square&labelColor=111827)
-![Chess](https://img.shields.io/badge/Chess-BBA5FF?style=flat-square&labelColor=111827)
+<img src="https://img.shields.io/badge/11-Real_local--first_tools-37E1CA?style=for-the-badge&labelColor=111827" alt="11 real tools" />
+<img src="https://img.shields.io/badge/218-Local_tests_passed-BBA5FF?style=for-the-badge&labelColor=111827" alt="218 local tests passed" />
+<img src="https://img.shields.io/badge/MIT-Open_source-FF90D1?style=for-the-badge&labelColor=111827" alt="MIT tools" />
 
-</td><td width="50%" valign="top">
-
-### 📄 [FarsiPDF Toolkit](https://github.com/pouyanmehri2026-dev/farsi-pdf-toolkit)
-Persian PDF extraction, Unicode normalization and text-quality diagnostics.
-
-![Python](https://img.shields.io/badge/Python-79C9FF?style=flat-square&logo=python&labelColor=111827)
-![MIT](https://img.shields.io/badge/MIT-64E1BC?style=flat-square&labelColor=111827)
-
-</td></tr><tr><td width="50%" valign="top">
-
-### 🧪 [OpenLab Toolkit](https://github.com/pouyanmehri2026-dev/openlab-toolkit)
-Eleven new local developer, data, privacy and learning utilities with tested CLI entry points.
-
-![Tests](https://img.shields.io/badge/Local_tests-218-64E1BC?style=flat-square&labelColor=111827)
-![Alpha](https://img.shields.io/badge/Release-Alpha-BBA5FF?style=flat-square&labelColor=111827)
-
-</td><td width="50%" valign="top">
-
-### 🖥️ [OpenLab Workbench](https://github.com/pouyanmehri2026-dev/openlab-toolkit/blob/main/WORKBENCH.md)
-A local browser dashboard for all eleven tools: real reports, file inputs and downloads.
-
-![UI](https://img.shields.io/badge/HTML%2FJS-79C9FF?style=flat-square&labelColor=111827)
-![Local](https://img.shields.io/badge/Offline-64E1BC?style=flat-square&labelColor=111827)
-
-</td></tr></table>
+</div>
 
 <details>
 <summary><b>🗂️ Explore all OpenLab tools</b></summary>
