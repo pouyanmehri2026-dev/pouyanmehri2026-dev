@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Pouyan Mehri — independent developer building useful open-source, local-first software" />
+<img src="assets/header-v4.svg" width="100%" alt="Pouyan Mehri — independent developer building useful open-source, local-first software" />
 
-<img src="assets/typing.svg" width="100%" alt="Local-first developer tools · Persian document processing · Chess, web apps and automation" />
+<img src="assets/typing-v4.svg" width="100%" alt="Local-first developer tools · Persian document processing · Chess, web apps and automation" />
 
 <br />
 
@@ -22,17 +22,17 @@ I'm **Pouyan**, an independent developer learning by building. I work on practic
 
 ## Technology stack
 
-<img src="assets/stack.svg" alt="Python, JavaScript, TypeScript, HTML and CSS" width="100%" />
+<img src="assets/stack-v4.svg" alt="Python, JavaScript, TypeScript, HTML and CSS" width="100%" />
 
 ## Featured projects
 
 <div align="center">
 
-<a href="https://github.com/pouyanmehri2026-dev/chess"><img src="assets/chess-card.svg" width="48%" alt="Chess — web interface, online play, bots and puzzles" /></a>
-<a href="https://github.com/pouyanmehri2026-dev/farsi-pdf-toolkit"><img src="assets/pdf-card.svg" width="48%" alt="FarsiPDF — Persian PDF extraction and text diagnostics" /></a>
+<a href="https://github.com/pouyanmehri2026-dev/chess"><img src="assets/chess-card-v4.svg" width="48%" alt="Chess — web interface, online play, bots and puzzles" /></a>
+<a href="https://github.com/pouyanmehri2026-dev/farsi-pdf-toolkit"><img src="assets/pdf-card-v4.svg" width="48%" alt="FarsiPDF — Persian PDF extraction and text diagnostics" /></a>
 
-<a href="https://github.com/pouyanmehri2026-dev/openlab-toolkit"><img src="assets/openlab-card.svg" width="48%" alt="OpenLab — 11 local-first open-source tools" /></a>
-<a href="https://github.com/pouyanmehri2026-dev/openlab-toolkit/blob/main/WORKBENCH.md"><img src="assets/workbench-card.svg" width="48%" alt="OpenLab Workbench — local browser dashboard for all eleven tools" /></a>
+<a href="https://github.com/pouyanmehri2026-dev/openlab-toolkit"><img src="assets/openlab-card-v4.svg" width="48%" alt="OpenLab — 11 local-first open-source tools" /></a>
+<a href="https://github.com/pouyanmehri2026-dev/openlab-toolkit/blob/main/WORKBENCH.md"><img src="assets/workbench-card-v4.svg" width="48%" alt="OpenLab Workbench — local browser dashboard for all eleven tools" /></a>
 
 <br />
 
@@ -67,7 +67,7 @@ I'm **Pouyan**, an independent developer learning by building. I work on practic
 
 <a href="https://github.com/pouyanmehri2026-dev?tab=repositories">View all repositories →</a>
 
-<img src="assets/footer.svg" width="100%" alt="Build. Learn. Improve." />
+<img src="assets/footer-v4.svg" width="100%" alt="Build. Learn. Improve." />
 
 </div>
 
